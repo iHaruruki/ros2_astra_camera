@@ -31,6 +31,14 @@ sudo make install
 sudo ldconfig # Refreshing the link library
 ```
 
+Remove libopencv
+```bash
+sudo rm -rf /usr/local/lib/libopencv*
+sudo rm -rf /usr/local/include/opencv4
+sudo rm -rf /usr/local/lib/cmake/opencv4
+sudo ldconfig
+```
+
 ### Getting Started
 
 #### Use cases
