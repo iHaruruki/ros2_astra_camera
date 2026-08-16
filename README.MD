@@ -83,7 +83,7 @@ ros2 launch astra_camera astra.launch.xml
 ● In terminal 2
 
 ```bash
-source /opt/ros/galactic/setup.bash 
+source /opt/ros/jazzy/setup.bash 
 source ./install/setup.bash 
 rviz2
 ```
@@ -91,7 +91,7 @@ rviz2
 ● List topics / services/ parameters (open a new terminal)
 
 ```bash
-source /opt/ros/galactic/setup.bash 
+source /opt/ros/jazzy/setup.bash 
 ros2 topic list
 ros2 service list 
 ros2 param list
