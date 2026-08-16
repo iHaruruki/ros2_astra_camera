@@ -52,6 +52,11 @@ mkdir -p ~/ros2_ws/src
 ● Install libusb rules
 
 ```bash
+cd ~/ros2_ws/src
+git clone https://github.com/iHaruruki/ros2_astra_camera.git
+```
+
+```bash
 cd ~/ros2_ws/src/ros2_astra_camera/astra_camera/scripts
 sudo bash install.sh
 sudo udevadm control --reload-rules && sudo udevadm trigger
